@@ -1,0 +1,7 @@
+{
+  "name": "VibeStyler",
+  "description": "Your ultimate AI fit checker. Mix, match, and style your vibe with a holographic virtual try-on experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
